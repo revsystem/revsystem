@@ -9,10 +9,10 @@
 ## Qiita posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Grok Bot に Backlog MCP サーバーをつないで課題を管理する](https://qiita.com/revsystem/items/a514bd52022df8d493df)
+- [Windows の Herdr アプリから WSL2 の Claude Code を herdr-core で動かし、子エージェントをペインに並べる](https://qiita.com/revsystem/items/f00e7f850bb55c8670c8)
 - [OpenAI の Decisions API を、RAG の rerank の判定器として Jev 1.14 と比べた](https://qiita.com/revsystem/items/416053253e1dd10585fd)
 - [AWS がリリースした判定専用モデル「Strands Decider 2B」を Jev と同じコーパスで検証した](https://qiita.com/revsystem/items/6a00d222dee59c7dec4a)
-- [TypeSafe Jev を RAG の rerank に使うと、Cohere Rerank より関連文書を正しく見分けられるのか検証した](https://qiita.com/revsystem/items/b619a211781af138e738)
-- [Amazon Bedrock の Fable 5 で PDF チャート画像の認識精度を検証する](https://qiita.com/revsystem/items/dd9688ca06d952efecf1)
 <!-- BLOG-POST-LIST:END -->
 
 ## Note posts
