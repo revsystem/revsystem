@@ -9,10 +9,10 @@
 ## Qiita posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Even G2 の AI エージェントに Grok Bot を設定し、音声で Backlog を操作する](https://qiita.com/revsystem/items/fd518ee3fac11cbc186d)
 - [Muse に Backlog MCP サーバーをつないで課題を管理する](https://qiita.com/revsystem/items/c7c91290e4a973028112)
 - [Backlog の RAG、今ならこう作る ― S3 Vectors と自前パイプラインの勘所](https://qiita.com/revsystem/items/f1e870ab36fac239575a)
 - [Grok Bot に Backlog MCP サーバーをつないで課題を管理する](https://qiita.com/revsystem/items/a514bd52022df8d493df)
-- [Windows の Herdr アプリから WSL2 の Claude Code を herdr-core で動かし、子エージェントをペインに並べる](https://qiita.com/revsystem/items/f00e7f850bb55c8670c8)
 <!-- BLOG-POST-LIST:END -->
 
 ## Note posts
